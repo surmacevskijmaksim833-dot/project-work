@@ -2,70 +2,142 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Мій сайт</title>
+    <title>Портфоліо</title>
 
     <style>
         body {
-            background-color: lightgray;
+            background-color: #333333;
             font-family: Arial;
-        }
-
-        h1 {
-            color: darkblue;
             text-align: center;
         }
 
+        table {
+            width: 80%;
+            margin: auto;
+            background-color: #f5e5a5;
+            padding: 10px;
+        }
+
+        td {
+            padding: 15px;
+        }
+
+        h1 {
+            color: #444444;
+        }
+
         h2 {
-            color: blue;
+            color: #444444;
+        }
+
+        .header {
+            background-color: #f5d98a;
+            border: 2px solid #c9b77d;
+        }
+
+        .photo {
+            background-color: tomato;
+            width: 30%;
+        }
+
+        .photo img {
+            width: 180px;
+        }
+
+        .info {
+            background-color: coral;
+            text-align: left;
+        }
+
+        .quote {
+            background-color: #f5d98a;
+        }
+
+        .footer {
+            background-color: #f5d98a;
+            text-align: center;
         }
 
         p {
-            font-size: 18px;
-        }
-
-        a {
-            color: blue;
+            font-size: 16px;
         }
     </style>
 </head>
 
 <body>
 
-    <h1>Мій сайт</h1>
+<table>
 
-    <hr>
 
-    <h2>Моя життєва цитата</h2>
+    <tr>
+        <td class="header">
+            <h1>ПОРТФОЛІО</h1>
+        </td>
+    </tr>
+>
+    <tr>
+        <td class="quote">
+            <h2>МОЄ ЖИТТЄВЕ КРЕДО</h2>
 
-    <p>
-        "Справжній успіх — це результат
-        дисципліни, наполегливості
-        та щоденної праці."
-    </p>
+            <p>
+                "Справжній успіх — це результат
+                дисципліни та наполегливої праці."
+            </p>
+        </td>
+    </tr>
 
-    <hr>
 
-    <h2>Біографія</h2>
+    <tr>
+        <td>
+            <table>
+                <tr>
 
-    <p>Мене звати Максим Сурмачевський.</p>
+                    <td class="photo">
+                        <img src="photo.jpeg.jpg">
+                    </td>
 
-    <p>Адреса: місто Ніжин.</p>
+                    <td class="info">
 
-    <p>Навчальний заклад: Ніжинський ліцей
-    імені Миколи Гоголя.</p>
+                        <p>
+                            <b>Ім'я та прізвище:</b>
+                            Максим Сурмачевський
+                        </p>
 
-    <p>Клас: 2 курс, природничо-математична група.</p>
+                        <p>
+                            <b>Дата народження:</b>
+                            2009 рік
+                        </p>
 
-    <hr>
+                        <p>
+                            <b>Місце навчання:</b>
+                            Ніжинський ліцей імені Миколи Гоголя
+                        </p>
 
-    <h2>Сфера інтересів</h2>
+                        <p>
+                            <b>Клас:</b>
+                            2 курс, природничо-математична група
+                        </p>
 
-    <p>Спорт, єдиноборства, саморозвиток та навчання.</p>
+                        <p>
+                            <b>Сфера інтересів:</b>
+                            Спорт, єдиноборства, саморозвиток та навчання
+                        </p>
 
-    <hr>
+                    </td>
 
-    <p>Сурмачевський Максим, 2026</p>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td class="footer">
+            <p>2026 © Сурмачевський Максим</p>
+        </td>
+    </tr>
+
+</table>
 
 </body>
 </html>
+
 
