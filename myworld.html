@@ -1,115 +1,111 @@
 
+<!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<title>Мої досягнення</title>
+    <meta charset="UTF-8">
+    <title>Мої досягнення</title>
 
-<style>
-body {
-    background-color: #333333;
-    font-family: Arial;
-    text-align: center;
-}
+    <style>
+        body {
+            background-color: #333333;
+            font-family: Arial;
+        }
 
-table {
-    width: 90%;
-    margin: auto;
-    background-color: #f5e5a5;
-    padding: 10px;
-}
+        .page {
+            width: 90%;
+            margin: auto;
+            background-color: #f9e6a0;
+            padding: 10px;
+        }
 
-td {
-    background-color: coral;
-    padding: 15px;
-}
+        h1 {
+            text-align: center;
+            color: #444444;
+            background-color: #f5d98b;
+            padding: 20px;
+        }
 
-h1 {
-    background-color: #f5d98a;
-    color: #444444;
-    padding: 20px;
-    text-align: center;
-}
+        .content {
+            display: flex;
+            background-color: coral;
+            padding: 20px;
+            align-items: center;
+        }
 
-h2 {
-    color: #444444;
-    text-align: center;
-}
+        .photos {
+            width: 35%;
+            text-align: center;
+        }
 
-p {
-    font-size: 17px;
-    text-align: left;
-}
+        .photos img {
+            width: 150px;
+            height: 190px;
+            margin: 8px;
+            border: 2px solid white;
+        }
 
-img {
-    width: 200px;
-    height: 260px;
-    object-fit: cover;
-    margin: 8px;
-}
+        .results {
+            width: 65%;
+            padding: 15px;
+            font-size: 17px;
+        }
 
-footer {
-    background-color: #f5d98a;
-    padding: 20px;
-    text-align: center;
-    font-size: 18px;
-}
-</style>
+        .footer {
+            text-align: center;
+            background-color: #f5d98b;
+            padding: 20px;
+            margin-top: 10px;
+        }
+    </style>
 </head>
 
 <body>
 
-<table>
+<div class="page">
 
-<tr>
-<td colspan="2">
-<h1>МОЇ ДОСЯГНЕННЯ</h1>
-</td>
-</tr>
+    <h1>МОЇ ДОСЯГНЕННЯ</h1>
 
-<tr>
+    <div class="content">
 
-<td width="40%">
+        <div class="photos">
+            <img src="europe.jpg">
+            <img src="medal.jpg">
+            <img src="kms.jpg">
+        </div>
 
-<img src="IMG_5996.webp">
+        <div class="results">
 
-<img src="IMG_2825.jpeg">
+            <ol>
+                <li>Чемпіон Європи з бойового самбо (Light No-Gi).</li>
+                <br>
 
-<img src="medali.jpg">
+                <li>Бронзовий призер чемпіонату Європи (Pro-Full).</li>
+                <br>
 
-</td>
+                <li>Кандидат у майстри спорту України з бойового самбо.</li>
+                <br>
 
-<td width="60%">
+                <li>Срібний призер чемпіонату України з бойового самбо (2026).</li>
+                <br>
 
-<h2>Сурмачевський Максим</h2>
+                <li>Триразовий чемпіон України з хортингу (2023–2025).</li>
+                <br>
 
-<p>1. Чемпіон Європи з бойового самбо (Light No-Gi).</p>
+                <li>Чемпіон SUB ONLY Championship — Autumn Cup Kyiv.</li>
+                <br>
 
-<p>2. Бронзовий призер чемпіонату Європи (Pro-Full).</p>
+                <li>Чемпіон Bullterrier Spring Championship.</li>
+            </ol>
 
-<p>3. Кандидат у майстри спорту з бойового самбо.</p>
+        </div>
 
-<p>4. Срібний призер чемпіонату України з бойового самбо (2026).</p>
+    </div>
 
-<p>5. Триразовий чемпіон України з хортингу (2023, 2024, 2025).</p>
+    <div class="footer">
+        Сурмачевський Максим © 2026
+    </div>
 
-<p>6. Багаторазовий призер чемпіонатів України з бойового самбо.</p>
-
-<p>7. Чемпіон SUB ONLY Championship — Autumn Cup Kyiv.</p>
-
-<p>8. Чемпіон Bullterrier Spring Championship.</p>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2">
-<footer>
-Сурмачевський Максим 2026
-</footer>
-</td>
-</tr>
-
-</table>
+</div>
 
 </body>
 </html>
