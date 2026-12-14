@@ -1,1 +1,116 @@
 
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Мої досягнення</title>
+
+<style>
+body {
+    background-color: #333333;
+    font-family: Arial;
+    text-align: center;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    background-color: #f5e5a5;
+    padding: 10px;
+}
+
+td {
+    background-color: coral;
+    padding: 15px;
+}
+
+h1 {
+    background-color: #f5d98a;
+    color: #444444;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #444444;
+    text-align: center;
+}
+
+p {
+    font-size: 17px;
+    text-align: left;
+}
+
+img {
+    width: 200px;
+    height: 260px;
+    object-fit: cover;
+    margin: 8px;
+}
+
+footer {
+    background-color: #f5d98a;
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<table>
+
+<tr>
+<td colspan="2">
+<h1>МОЇ ДОСЯГНЕННЯ</h1>
+</td>
+</tr>
+
+<tr>
+
+<td width="40%">
+
+<img src="IMG_5996.webp">
+
+<img src="IMG_2825.jpeg">
+
+<img src="medali.jpg">
+
+</td>
+
+<td width="60%">
+
+<h2>Сурмачевський Максим</h2>
+
+<p>1. Чемпіон Європи з бойового самбо (Light No-Gi).</p>
+
+<p>2. Бронзовий призер чемпіонату Європи (Pro-Full).</p>
+
+<p>3. Кандидат у майстри спорту з бойового самбо.</p>
+
+<p>4. Срібний призер чемпіонату України з бойового самбо (2026).</p>
+
+<p>5. Триразовий чемпіон України з хортингу (2023, 2024, 2025).</p>
+
+<p>6. Багаторазовий призер чемпіонатів України з бойового самбо.</p>
+
+<p>7. Чемпіон SUB ONLY Championship — Autumn Cup Kyiv.</p>
+
+<p>8. Чемпіон Bullterrier Spring Championship.</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<footer>
+Сурмачевський Максим 2026
+</footer>
+</td>
+</tr>
+
+</table>
+
+</body>
+</html>
+
